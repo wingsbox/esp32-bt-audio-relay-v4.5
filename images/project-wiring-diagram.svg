@@ -1,0 +1,51 @@
+<svg viewBox="0 0 760 460" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif">
+  <title>ESP32 Bluetooth Audio Relay - Wiring Diagram</title>
+  <desc>ESP32-WROOM-32D wiring: OLED on GPIO22/GPIO23 (I2C 0x3C), three keys on GPIO12/13/14, JBL headset over Bluetooth A2DP/HFP.</desc>
+
+  <text x="380" y="34" text-anchor="middle" font-size="19" font-weight="600" fill="#202124">ESP32 蓝牙音频中继 · 硬件接线图</text>
+  <text x="380" y="57" text-anchor="middle" font-size="12" fill="#5f6368">ESP32 Bluetooth Audio Relay — Hardware wiring diagram</text>
+
+  <rect x="280" y="85" width="200" height="54" rx="10" fill="#e6f4ea" stroke="#1e8e3e" stroke-width="1.5"/>
+  <text x="380" y="107" text-anchor="middle" font-size="14" font-weight="600" fill="#137333">JBL 蓝牙耳机</text>
+  <text x="380" y="126" text-anchor="middle" font-size="11" fill="#137333">A2DP 播放 · HFP 麦克风</text>
+
+  <line x1="380" y1="139" x2="380" y2="178" stroke="#5f6368" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="392" y="162" font-size="11" fill="#5f6368">蓝牙 2.4G</text>
+
+  <rect x="280" y="180" width="200" height="210" rx="12" fill="#e7f1ff" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="380" y="205" text-anchor="middle" font-size="14" font-weight="600" fill="#1558b0">ESP32-WROOM-32D</text>
+  <text x="300" y="235" font-size="12" fill="#202124">GPIO22 · SDA (OLED)</text>
+  <text x="300" y="260" font-size="12" fill="#202124">GPIO23 · SCL (OLED)</text>
+  <text x="300" y="285" font-size="12" fill="#202124">GPIO12 · 模式键 MODE</text>
+  <text x="300" y="310" font-size="12" fill="#202124">GPIO13 · 录音键 REC</text>
+  <text x="300" y="335" font-size="12" fill="#202124">GPIO14 · 设置/下一首</text>
+  <text x="300" y="368" font-size="11" fill="#5f6368">WiFi · HTTP · ESP-NOW</text>
+
+  <rect x="40" y="230" width="160" height="96" rx="10" fill="#fff4e5" stroke="#f57c00" stroke-width="1.5"/>
+  <text x="120" y="255" text-anchor="middle" font-size="14" font-weight="600" fill="#b06000">OLED 0.96 寸</text>
+  <text x="120" y="279" text-anchor="middle" font-size="11" fill="#b06000">I2C · 地址 0x3C</text>
+  <text x="120" y="298" text-anchor="middle" font-size="11" fill="#b06000">128x64 · 400 kHz</text>
+  <text x="120" y="316" text-anchor="middle" font-size="11" fill="#b06000">黄蓝双色屏</text>
+
+  <line x1="200" y1="255" x2="278" y2="255" stroke="#5f6368" stroke-width="1.5"/>
+  <text x="239" y="249" text-anchor="middle" font-size="11" fill="#5f6368">SDA 22</text>
+  <line x1="200" y1="295" x2="278" y2="295" stroke="#5f6368" stroke-width="1.5"/>
+  <text x="239" y="311" text-anchor="middle" font-size="11" fill="#5f6368">SCL 23</text>
+
+  <rect x="520" y="185" width="200" height="56" rx="10" fill="#f3e8fd" stroke="#7b1fa2" stroke-width="1.5"/>
+  <text x="620" y="208" text-anchor="middle" font-size="14" font-weight="600" fill="#611c8e">按键 1 · 模式</text>
+  <text x="620" y="227" text-anchor="middle" font-size="11" fill="#611c8e">GPIO12 · MODE (启动脚)</text>
+  <line x1="480" y1="213" x2="518" y2="213" stroke="#5f6368" stroke-width="1.5"/>
+
+  <rect x="520" y="265" width="200" height="56" rx="10" fill="#f3e8fd" stroke="#7b1fa2" stroke-width="1.5"/>
+  <text x="620" y="288" text-anchor="middle" font-size="14" font-weight="600" fill="#611c8e">按键 2 · 录音</text>
+  <text x="620" y="307" text-anchor="middle" font-size="11" fill="#611c8e">GPIO13 · REC (自锁开关)</text>
+  <line x1="480" y1="293" x2="518" y2="293" stroke="#5f6368" stroke-width="1.5"/>
+
+  <rect x="520" y="345" width="200" height="56" rx="10" fill="#f3e8fd" stroke="#7b1fa2" stroke-width="1.5"/>
+  <text x="620" y="368" text-anchor="middle" font-size="14" font-weight="600" fill="#611c8e">按键 3 · 设置/下一首</text>
+  <text x="620" y="387" text-anchor="middle" font-size="11" fill="#611c8e">GPIO14 · SET / NEXT</text>
+  <line x1="480" y1="373" x2="518" y2="373" stroke="#5f6368" stroke-width="1.5"/>
+
+  <text x="380" y="435" text-anchor="middle" font-size="11" fill="#80868b">供电：3V3 / GND 按各模块要求连接 · GPIO12 上电瞬间请勿按住</text>
+</svg>
