@@ -1,0 +1,16 @@
+--- D:/0.ESP32-WROOM-32D/idf-project/patches/btc_a2dp_source.c.orig	2026-12-17 13:22:56.692884600 +0800
++++ D:/esp-idf/components/bt/host/bluedroid/btc/profile/std/a2dp/btc_a2dp_source.c	2026-12-17 13:23:27.454393000 +0800
+@@ -83,7 +83,12 @@
+ #define MAX_PCM_FRAME_NUM_PER_TICK             21 // 14 for 20ms
+ #endif
+ 
+-#define BTC_MEDIA_AA_BUF_SIZE                  (4096+16)
++/* V3.2 堆碎片修复：原 4096+16=4112 对 SBC 严重过大。
++   实际 TxAaMtuSize = min(BUF_SIZE - offset - BT_HDR, 耳机MTU)，SBC 耳机 MTU 典型 <=672，
++   即每包最多填 ~650 字节，4112 纯属浪费且长跑后堆碎片化难以凑出 4112 连续块
++   (崩溃时 largest_block 仅 3328 -> osi_malloc 失败 -> 无声/卡顿)。
++   缩到 2048 仍远超任何 SBC 包需求，且低于常见碎片后的最大块，彻底消除分配失败。 */
++#define BTC_MEDIA_AA_BUF_SIZE                  (2048)
+ 
+ #if (BTA_AV_CO_CP_SCMS_T == TRUE)
+ #define BTC_MEDIA_AA_SBC_OFFSET (AVDT_MEDIA_OFFSET + BTA_AV_SBC_HDR_SIZE + 1)
