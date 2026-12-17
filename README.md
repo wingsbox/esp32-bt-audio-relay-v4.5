@@ -27,6 +27,10 @@ A Bluetooth audio relay built on **ESP32-WROOM-32D**: streams audio from an HTTP
 
 ## 硬件 / Hardware
 
+> 硬件接线示意图 / Hardware wiring diagram:
+>
+> ![ESP32 蓝牙音频中继接线图](images/project-wiring-diagram.svg)
+
 - **MCU**: ESP32-WROOM-32D (双核 Xtensa LX6, 520KB SRAM, **无 PSRAM / no PSRAM**)
 - **OLED**: SSD1306 128×64, I2C0 (SDA=GPIO22, SCL=GPIO23), 地址 0x3C
 - **按键 Keys**: GPIO12 (MODE), GPIO13 (PREV/REC), GPIO14 (NEXT/SETUP)
